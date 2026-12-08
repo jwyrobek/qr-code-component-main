@@ -18,6 +18,7 @@ main {
     border-radius: 20px;
     text-align: center;
     background-color: white;
+    box-shadow: 4px 8px 4px rgb(0,0,0, 0.1);
 }
 
 img {
